@@ -3,6 +3,29 @@ export type Faq = {
   answer: string;
 };
 
+export const generalFaqs: Faq[] = [
+  {
+    question: "What types of equipment do you work on?",
+    answer:
+      "Medical devices, electronic boards, and general electronics, including mobile phones and home electronics. If you're not sure whether your equipment is covered, ask on the discovery call.",
+  },
+  {
+    question: "Is the discovery call really free?",
+    answer:
+      "Yes. The call is free, and there's no obligation. It's a chance to talk through your equipment, your timeline, and pricing.",
+  },
+  {
+    question: "What happens on the discovery call?",
+    answer:
+      "We talk through the problem, the equipment, and what you need. You leave with a recommended next step and an idea of the cost.",
+  },
+  {
+    question: "How quickly can you get started?",
+    answer:
+      "It depends on the equipment and the current workload. On the discovery call, we agree on a start date and a realistic timeline before any work begins.",
+  },
+];
+
 export const serviceFaqs: Faq[] = [
   {
     question: "How does pricing work?",
