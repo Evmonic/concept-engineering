@@ -27,7 +27,7 @@ export const equipment: Equipment[] = [
     slug: "general-electronics",
     title: "General Electronics",
     summary:
-      "Business and personal electronic equipment that needs a reliable expert fix.",
+      "Mobile phones, home electronics and business equipment that need a reliable expert fix.",
     icon: Zap,
   },
 ];
