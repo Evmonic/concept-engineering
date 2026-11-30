@@ -4,6 +4,8 @@ export const site = {
   phoneHref: "tel:+18565710568",
   email: "info@conceptengineeringsolutions.com",
   location: "Collingswood, NJ",
+  // TODO: add business hours once Edward confirms them, e.g. "Mon to Fri, 9am to 5pm"
+  hours: "",
 };
 
 export const mainNav = [
