@@ -45,7 +45,7 @@ export default function ContactPage() {
           {methods.map(({ label, value, href, icon: Icon }) => (
             <div
               key={label}
-              className="flex flex-col gap-4 rounded-2xl border border-line p-7"
+              className="flex min-w-0 flex-col gap-4 rounded-2xl border border-line p-7"
             >
               <span className="flex size-12 items-center justify-center rounded-xl bg-mist">
                 <Icon
@@ -61,7 +61,7 @@ export default function ContactPage() {
                 {href ? (
                   <a
                     href={href}
-                    className="mt-1 block break-words text-lg font-semibold hover:text-brand-deep"
+                    className="mt-1 block text-base font-semibold wrap-anywhere hover:text-brand-deep sm:text-lg"
                   >
                     {value}
                   </a>
