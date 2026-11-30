@@ -14,7 +14,7 @@ export function SiteFooter() {
             </span>
           </Link>
           <p className="max-w-xs leading-relaxed">
-            AI-powered diagnostics, repair and maintenance for medical devices
+            AI-powered diagnostics, repair, and maintenance for medical devices
             and electronics.
           </p>
         </div>

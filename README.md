@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Evmonic/concept-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/Evmonic/concept-engineering/actions/workflows/ci.yml)
 
-Website for **Concept Engineering**, a Collingswood, NJ engineering service providing diagnostics, repair, maintenance, consulting, training and technical advisory for medical devices, electronic boards and general electronics.
+Website for **Concept Engineering**, a Collingswood, NJ engineering service providing diagnostics, repair, maintenance, consulting, training, and technical advisory for medical devices, electronic boards, and general electronics.
 
 Its main difference is AI-assisted diagnostics: workflow automation speeds up fault-finding, and an experienced Biomedical & Clinical Engineer reviews every finding and leads the repair.
 

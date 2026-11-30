@@ -11,23 +11,23 @@ export type Equipment = {
 export const equipment: Equipment[] = [
   {
     slug: "medical-devices",
-    title: "Medical Devices",
+    title: "Medical devices",
     summary:
-      "Clinical and diagnostic equipment used by hospitals, clinics and device companies.",
+      "Clinical and diagnostic equipment used by hospitals, clinics, and device companies.",
     icon: HeartPulse,
   },
   {
     slug: "electronic-boards",
-    title: "Electronic Boards",
+    title: "Electronic boards",
     summary:
       "PCBs and control boards diagnosed and repaired down to component level.",
     icon: CircuitBoard,
   },
   {
     slug: "general-electronics",
-    title: "General Electronics",
+    title: "General electronics",
     summary:
-      "Mobile phones, home electronics and business equipment that need a reliable expert fix.",
+      "Mobile phones, home electronics, and business equipment that need a reliable expert fix.",
     icon: Zap,
   },
 ];

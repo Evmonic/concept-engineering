@@ -2,10 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Activity, Check, Clock, FastForward, Wrench } from "lucide-react";
 import { ClosingCta } from "@/components/home/closing-cta";
+import { FaqSection } from "@/components/faq-section";
 import { PageHeader } from "@/components/page-header";
+import { aiFaqs } from "@/lib/faqs";
 
 export const metadata: Metadata = {
-  title: "AI-Powered Diagnostics",
+  title: "AI-powered diagnostics",
   description:
     "How AI and workflow automation make diagnostics faster and more consistent for medical devices and electronics, with every finding reviewed by an experienced engineer.",
 };
@@ -36,7 +38,7 @@ const benefits = [
 const steps = [
   {
     title: "Intake and symptom capture",
-    text: "Equipment details, history and symptoms are recorded in a consistent structure.",
+    text: "Equipment details, history, and symptoms are recorded in a consistent structure.",
   },
   {
     title: "AI-assisted analysis",
@@ -48,7 +50,7 @@ const steps = [
   },
   {
     title: "Repair plan and report",
-    text: "You get a clear explanation of the failure, the next steps and how to prevent it happening again.",
+    text: "You get a clear explanation of the failure, the next steps, and how to prevent it happening again.",
   },
 ];
 
@@ -88,7 +90,7 @@ export default function AiDiagnosticsPage() {
         <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-5 text-lg leading-relaxed text-body">
           <p>
             Most of the time a repair takes is spent working out what is wrong:
-            gathering symptoms, testing ideas and ruling out causes one by one.
+            gathering symptoms, testing ideas, and ruling out causes one by one.
           </p>
           <p>
             AI and automation make that stage faster and more consistent. Every
@@ -155,7 +157,7 @@ export default function AiDiagnosticsPage() {
           <p className="mt-5 text-lg leading-relaxed text-body">
             Automation narrows the options. An engineer with almost two decades
             of experience decides what the findings mean, whether equipment is
-            safe to return to service and which repair is right.
+            safe to return to service, and which repair is right.
           </p>
         </div>
         <ul className="flex min-w-0 flex-[1_1_360px] flex-col gap-4 rounded-2xl bg-ink p-8 text-white">
@@ -171,9 +173,11 @@ export default function AiDiagnosticsPage() {
         </ul>
       </section>
 
+      <FaqSection faqs={aiFaqs} />
+
       <ClosingCta
         title="See how it applies to your equipment."
-        text="Bring your symptoms, equipment type and timeline to a free call. No obligation."
+        text="Bring your symptoms, equipment type, and timeline to a free call. No obligation."
       />
     </main>
   );

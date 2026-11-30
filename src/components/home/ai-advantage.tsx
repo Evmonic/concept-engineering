@@ -31,7 +31,7 @@ export function AiAdvantage() {
         </h2>
         <p className="text-lg leading-relaxed text-body">
           AI and workflow automation take on the slow first stage of
-          fault-finding: sorting symptoms, logs and test data. That leaves
+          fault-finding: sorting symptoms, logs, and test data. That leaves
           almost two decades of engineering judgement for the part that matters:
           deciding what gets repaired and how. Your equipment is back in service
           sooner.

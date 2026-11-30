@@ -3,7 +3,7 @@ import Link from "next/link";
 const workflow = [
   {
     title: "Fault isolation",
-    detail: "Symptoms, logs and test data triaged",
+    detail: "Symptoms, logs, and test data triaged",
     tag: "AI-assisted",
     ai: true,
   },
@@ -15,7 +15,7 @@ const workflow = [
   },
   {
     title: "Repair plan",
-    detail: "Parts, steps and timeline agreed",
+    detail: "Parts, steps, and timeline agreed",
     tag: "Engineer-led",
     ai: false,
   },
@@ -27,7 +27,7 @@ export function Hero() {
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-6 py-20 md:py-28">
         <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-6">
           <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem]">
-            Faster Diagnostics and Repairs To Get Your Equipment Up and Running
+            Faster diagnostics and repairs to get your equipment up and running
           </h1>
 
           <p className="max-w-xl text-lg leading-relaxed text-white/75">

@@ -12,11 +12,11 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Concept Engineering | Faster Diagnostics, Powered by AI",
+    default: "Concept Engineering | Faster diagnostics, powered by AI",
     template: "%s | Concept Engineering",
   },
   description:
-    "AI-powered diagnostics, repair and maintenance for medical devices, electronic boards and general electronics.",
+    "AI-powered diagnostics, repair, and maintenance for medical devices, electronic boards, and general electronics.",
 };
 
 export default function RootLayout({

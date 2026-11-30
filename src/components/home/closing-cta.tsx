@@ -7,7 +7,7 @@ type ClosingCtaProps = {
 
 export function ClosingCta({
   title = "Not sure what you need?",
-  text = "Book a free discovery call to talk through your equipment, your timeline and pricing.",
+  text = "Book a free discovery call to talk through your equipment, your timeline, and pricing.",
 }: ClosingCtaProps) {
   return (
     <section className="mx-auto max-w-6xl px-6 py-24">

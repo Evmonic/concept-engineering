@@ -34,7 +34,7 @@ export const services: Service[] = [
       "Written summary of the cause of failure",
     ],
     audience:
-      "Hospitals, clinics, device makers, electronics manufacturers and anyone facing an unexplained failure.",
+      "Hospitals, clinics, device makers, electronics manufacturers, and anyone facing an unexplained failure.",
     equipment: ["medical-devices", "electronic-boards", "general-electronics"],
     icon: ScanSearch,
   },
@@ -80,7 +80,7 @@ export const services: Service[] = [
     summary:
       "Expert guidance on medical device and electronics problems and equipment decisions.",
     description:
-      "Expert guidance on device and electronics issues, equipment decisions and problems that fall between vendors.",
+      "Expert guidance on device and electronics issues, equipment decisions, and problems that fall between vendors.",
     included: [
       "Independent assessment of the problem",
       "Equipment selection advice",
@@ -88,7 +88,7 @@ export const services: Service[] = [
       "Prioritized next steps",
     ],
     audience:
-      "Healthcare facilities, device companies and managers who want an independent view.",
+      "Healthcare facilities, device companies, and managers who want an independent view.",
     equipment: ["medical-devices", "electronic-boards"],
     icon: MessagesSquare,
   },
@@ -98,7 +98,7 @@ export const services: Service[] = [
     summary:
       "Hands-on and remote training for technicians and staff on care and troubleshooting.",
     description:
-      "Hands-on and remote training on equipment care, troubleshooting and diagnostics.",
+      "Hands-on and remote training on equipment care, troubleshooting, and diagnostics.",
     included: [
       "Troubleshooting sessions",
       "Diagnostic method and documentation",
@@ -112,11 +112,11 @@ export const services: Service[] = [
   },
   {
     slug: "technical-advisory",
-    title: "Technical Advisory",
+    title: "Technical advisory",
     summary:
       "One-off or ongoing advice on equipment lifecycle and smarter repair workflows.",
     description:
-      "One-off or ongoing advice on technical strategy, equipment lifecycle and automating repair and maintenance workflows.",
+      "One-off or ongoing advice on technical strategy, equipment lifecycle, and automating repair and maintenance workflows.",
     included: [
       "Lifecycle and replacement planning",
       "Repair and maintenance workflow review",
