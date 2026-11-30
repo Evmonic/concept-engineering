@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Concept Engineering
 
-## Getting Started
+[![CI](https://github.com/Evmonic/concept-engineering/actions/workflows/ci.yml/badge.svg)](https://github.com/Evmonic/concept-engineering/actions/workflows/ci.yml)
 
-First, run the development server:
+Website for **Concept Engineering**, a Collingswood, NJ engineering service providing diagnostics, repair, maintenance, consulting, training and technical advisory for medical devices, electronic boards and general electronics.
+
+Its main difference is AI-assisted diagnostics: workflow automation speeds up fault-finding, and an experienced Biomedical & Clinical Engineer reviews every finding and leads the repair.
+
+Designed and built by [Evmonic](https://github.com/Evmonic).
+
+## Tech stack
+
+| Area                 | Tool                                                   |
+| -------------------- | ------------------------------------------------------ |
+| Framework            | [Next.js](https://nextjs.org) (App Router, TypeScript) |
+| Styling              | [Tailwind CSS](https://tailwindcss.com)                |
+| Icons                | [Lucide](https://lucide.dev)                           |
+| Content and bookings | [Sanity](https://www.sanity.io) (planned)              |
+| Email                | [Resend](https://resend.com) (planned)                 |
+| Hosting              | [Vercel](https://vercel.com)                           |
+| DNS and security     | [Cloudflare](https://www.cloudflare.com)               |
+
+## Getting started
+
+Requires Node 22 (see `.nvmrc`).
 
 ```bash
+git clone https://github.com/Evmonic/concept-engineering.git
+cd concept-engineering
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command         | What it does               |
+| --------------- | -------------------------- |
+| `npm run dev`   | Start the local dev server |
+| `npm run build` | Create a production build  |
+| `npm run start` | Serve the production build |
+| `npm run lint`  | Run ESLint                 |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+  app/            Routes, layout and global styles
+  components/     UI components (home/ holds homepage sections)
+  lib/            Site config and shared data
+public/brand/     Logo assets
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Brand
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Token          | Hex       | Use                            |
+| -------------- | --------- | ------------------------------ |
+| `ink`          | `#16191A` | Dark backgrounds, body text    |
+| `brand`        | `#0C89C5` | Logo blue, icons               |
+| `brand-bright` | `#1E9BDB` | Buttons and highlights on dark |
+| `brand-deep`   | `#0A6FA3` | Links and labels on white      |
+| `mist`         | `#EEF5FA` | Light section backgrounds      |
 
-## Deploy on Vercel
+Font: DM Sans.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Continuous integration
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub Actions runs lint and a production build on every push and pull request to `main`. Dependabot checks for dependency updates weekly.
+
+## License
+
+© 2026 Concept Engineering. All rights reserved. The source code is public for portfolio purposes; the brand, logo and content may not be reused.
