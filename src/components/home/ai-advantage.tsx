@@ -27,13 +27,14 @@ export function AiAdvantage() {
           The AI advantage
         </p>
         <h2 className="text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
-          Less downtime, because diagnostics start sooner.
+          Less downtime, because diagnostics start sooner
         </h2>
         <p className="text-lg leading-relaxed text-body">
           AI and workflow automation take on the slow first stage of
-          fault-finding: sorting symptoms, logs and test data. That leaves 18+
-          years of engineering judgement for the part that matters, deciding
-          what gets repaired and how. Your equipment is back in service sooner.
+          fault-finding: sorting symptoms, logs and test data. That leaves
+          almost two decades of engineering judgement for the part that matters:
+          deciding what gets repaired and how. Your equipment is back in service
+          sooner.
         </p>
         <Link
           href="/ai-diagnostics"

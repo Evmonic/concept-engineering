@@ -26,22 +26,15 @@ export function Hero() {
     <section className="bg-hero text-white">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-14 px-6 py-20 md:py-28">
         <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-6">
-          <p className="text-sm font-semibold uppercase tracking-[0.08em] text-brand-bright">
-            18+ years · Biomedical &amp; Clinical Engineering
-          </p>
-
-          <h1 className="text-4xl font-bold leading-[1.04] tracking-tight sm:text-5xl lg:text-6xl">
-            Faster diagnostics.
-            <br />
-            Faster repairs.
-            <br />
-            Powered by AI.
+          <h1 className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-[3.4rem]">
+            Faster Diagnostics and Repairs To Get Your Equipment Up and Running
           </h1>
 
           <p className="max-w-xl text-lg leading-relaxed text-white/75">
-            Expert diagnostics, repair, maintenance and technical advisory for
-            medical devices, electronic boards and general electronics, from a
-            Biomedical &amp; Clinical Engineer with 18+ years of experience.
+            Expert diagnostics, repair, maintenance, and technical advisory for
+            medical devices, electronic boards, and general electronics. All
+            backed by nearly two decades of experience across biomedical and
+            clinical engineering.
           </p>
 
           <div className="mt-2 flex flex-wrap gap-3">

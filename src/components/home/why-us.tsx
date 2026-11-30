@@ -8,7 +8,7 @@ const reasons = [
     detail: "AI and automation remove the slow steps.",
   },
   {
-    title: "One accountable expert",
+    title: "An Accountable Expert",
     detail: "The same engineer from first call to finished job.",
   },
   {
@@ -32,7 +32,7 @@ export function WhyUs() {
       <div className="mx-auto flex max-w-6xl flex-wrap gap-14 px-6 py-24">
         <div className="min-w-0 flex-[1_1_480px]">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
-            A specialist you can reach directly.
+            Specialized Expertise You Can Reach Directly
           </h2>
           <div className="mt-8 grid gap-7 sm:grid-cols-2">
             {reasons.map((r) => (
