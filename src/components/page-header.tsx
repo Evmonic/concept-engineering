@@ -2,9 +2,15 @@ type PageHeaderProps = {
   eyebrow: string;
   title: string;
   intro: string;
+  children?: React.ReactNode;
 };
 
-export function PageHeader({ eyebrow, title, intro }: PageHeaderProps) {
+export function PageHeader({
+  eyebrow,
+  title,
+  intro,
+  children,
+}: PageHeaderProps) {
   return (
     <section className="bg-hero text-white">
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-24">
@@ -17,6 +23,7 @@ export function PageHeader({ eyebrow, title, intro }: PageHeaderProps) {
         <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">
           {intro}
         </p>
+        {children && <div className="mt-8">{children}</div>}
       </div>
     </section>
   );
