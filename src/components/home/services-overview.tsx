@@ -8,7 +8,7 @@ export function ServicesOverview() {
         Services
       </p>
       <h2 className="mt-3 max-w-2xl text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
-        Nearly two Decades of Experience Applied to Your Diagnostics, Repair,
+        Nearly Two Decades of Experience Applied to Your Diagnostics, Repair,
         and Everything After
       </h2>
 

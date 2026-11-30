@@ -2,7 +2,7 @@ export const site = {
   name: "Concept Engineering",
   phone: "+1 856-571-0568",
   phoneHref: "tel:+18565710568",
-  email: "newtonkwaw@hotmail.com",
+  email: "info@conceptengineeringsolutions.com",
   location: "Collingswood, NJ",
 };
 
