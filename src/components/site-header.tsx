@@ -1,0 +1,118 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState } from "react";
+import { mainNav } from "@/lib/site";
+
+export function SiteHeader() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+
+  return (
+    <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-3">
+        <Link
+          href="/"
+          aria-label="Concept Engineering home"
+          onClick={close}
+          className="shrink-0"
+        >
+          <Image
+            src="/brand/logo-mark.png"
+            alt=""
+            width={44}
+            height={47}
+            priority
+          />
+        </Link>
+
+        <nav aria-label="Main" className="hidden items-center gap-8 md:flex">
+          {mainNav.map((item) => {
+            const active = pathname === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                aria-current={active ? "page" : undefined}
+                className={`text-[15px] font-medium transition-colors hover:text-brand-deep ${
+                  active ? "text-brand-deep" : "text-ink/80"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
+        </nav>
+
+        <div className="flex items-center gap-3">
+          <Link
+            href="/book"
+            className="hidden rounded-lg bg-ink px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-brand-deeper sm:inline-flex"
+          >
+            Book a Free Discovery Call
+          </Link>
+
+          <button
+            type="button"
+            onClick={() => setOpen(!open)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? "Close menu" : "Open menu"}
+            className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line text-ink md:hidden"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              aria-hidden="true"
+            >
+              {open ? (
+                <path d="M6 6l12 12M18 6L6 18" />
+              ) : (
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              )}
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <nav
+          id="mobile-menu"
+          aria-label="Mobile"
+          className="border-t border-line bg-white md:hidden"
+        >
+          <ul className="mx-auto flex max-w-6xl flex-col px-6 py-4">
+            {mainNav.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  onClick={close}
+                  className="block py-3 text-base font-medium text-ink"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+            <li className="pt-3">
+              <Link
+                href="/book"
+                onClick={close}
+                className="block rounded-lg bg-ink px-5 py-3 text-center font-semibold text-white"
+              >
+                Book a Free Discovery Call
+              </Link>
+            </li>
+          </ul>
+        </nav>
+      )}
+    </header>
+  );
+}
