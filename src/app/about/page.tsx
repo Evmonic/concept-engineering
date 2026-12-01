@@ -151,17 +151,17 @@ export default function AboutPage() {
             faster by combining engineering expertise with AI-powered tools.
           </blockquote>
           <Link
-            href="/book"
+            href="/contact#enquiry"
             className="mt-8 inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
           >
-            Book a Free Discovery Call
+            Request a free discovery call
           </Link>
         </figure>
       </section>
 
       <ClosingCta
         title="Work directly with your engineer."
-        text="Book a free call to talk through your equipment with the person who will actually do the work. No obligation."
+        text="Request a free call to talk through your equipment with the person who will actually do the work. No obligation."
       />
     </main>
   );

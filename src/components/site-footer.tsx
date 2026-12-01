@@ -21,7 +21,7 @@ export function SiteFooter() {
 
         <nav
           aria-label="Footer"
-          className="flex flex-[0_1_200px] flex-col gap-2.5"
+          className="flex flex-[0_1_240px] flex-col gap-2.5"
         >
           {mainNav.map((item) => (
             <Link key={item.href} href={item.href} className="hover:text-white">
@@ -29,10 +29,10 @@ export function SiteFooter() {
             </Link>
           ))}
           <Link
-            href="/book"
+            href="/contact#enquiry"
             className="font-semibold text-brand-bright hover:text-white"
           >
-            Book a Free Discovery Call
+            Request a free discovery call
           </Link>
         </nav>
 

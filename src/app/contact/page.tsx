@@ -1,19 +1,26 @@
 import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
-import { ClosingCta } from "@/components/home/closing-cta";
+import { EnquiryForm } from "@/components/contact/enquiry-form";
 import { PageHeader } from "@/components/page-header";
 import { site } from "@/lib/site";
+
+const [emailUser, emailDomain] = site.email.split("@");
 
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact Concept Engineering in Collingswood, NJ by email or phone, or book a free discovery call.",
+    "Send Concept Engineering an enquiry about your medical devices, electronic boards, or general electronics, and request a free discovery call.",
 };
 
 const methods = [
   {
     label: "Email",
-    value: site.email,
+    value: (
+      <>
+        {emailUser}@<wbr />
+        {emailDomain}
+      </>
+    ),
     href: `mailto:${site.email}`,
     icon: Mail,
   },
@@ -37,47 +44,53 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Get in touch"
-        intro="The quickest way to get started is a free discovery call. For anything else, you can reach Edward directly."
+        intro="Tell us about your equipment and what you need. Edward will review your enquiry and get back to you to arrange a free discovery call."
       />
 
-      <section className="mx-auto max-w-6xl px-6 pt-24">
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mx-auto grid max-w-6xl gap-14 px-6 py-24 lg:grid-cols-[minmax(0,1fr)_360px]">
+        <div id="enquiry" className="min-w-0 scroll-mt-28">
+          <h2 className="text-3xl font-bold tracking-tight">Send an enquiry</h2>
+          <p className="mt-3 text-lg text-body">
+            The more detail you share, the faster Edward can help.
+          </p>
+          <div className="mt-10">
+            <EnquiryForm />
+          </div>
+        </div>
+
+        <aside className="flex min-w-0 flex-col gap-4">
+          <h2 className="text-lg font-semibold">Other ways to reach us</h2>
           {methods.map(({ label, value, href, icon: Icon }) => (
             <div
               key={label}
-              className="flex min-w-0 flex-col gap-4 rounded-2xl border border-line p-7"
+              className="flex min-w-0 items-start gap-4 rounded-2xl border border-line p-5"
             >
-              <span className="flex size-12 items-center justify-center rounded-xl bg-mist">
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-mist">
                 <Icon
-                  className="size-6 text-brand"
+                  className="size-5 text-brand"
                   strokeWidth={1.8}
                   aria-hidden="true"
                 />
               </span>
-              <div>
-                <h2 className="text-sm font-semibold uppercase tracking-[0.08em] text-brand-deep">
+              <div className="min-w-0">
+                <h3 className="text-sm font-semibold uppercase tracking-[0.08em] text-brand-deep">
                   {label}
-                </h2>
+                </h3>
                 {href ? (
                   <a
                     href={href}
-                    className="mt-1 block text-base font-semibold wrap-anywhere hover:text-brand-deep sm:text-lg"
+                    className="mt-1 block text-[15px] font-semibold wrap-anywhere hover:text-brand-deep"
                   >
                     {value}
                   </a>
                 ) : (
-                  <p className="mt-1 text-lg font-semibold">{value}</p>
+                  <p className="mt-1 text-[15px] font-semibold">{value}</p>
                 )}
               </div>
             </div>
           ))}
-        </div>
+        </aside>
       </section>
-
-      <ClosingCta
-        title="Prefer to talk it through?"
-        text="Book a free discovery call to discuss your equipment, your timeline, and pricing. No obligation."
-      />
     </main>
   );
 }

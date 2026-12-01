@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         intro="How we collect, use, and protect the information you share with us."
       />
 
-      <LegalContent updated="November 30, 2026">
+      <LegalContent updated="December 1, 2026">
         <h2>Who we are</h2>
         <p>
           Concept Engineering provides diagnostics, repair, maintenance,
@@ -34,7 +34,9 @@ export default function PrivacyPage() {
           <li>
             Details about your equipment and the problem you need help with
           </li>
-          <li>Your preferred date and time for a discovery call</li>
+          <li>
+            How urgent your request is and how you would like to be contacted
+          </li>
           <li>Anything else you include in a form, email, or phone call</li>
         </ul>
         <p>
@@ -57,10 +59,10 @@ export default function PrivacyPage() {
         <h2>Who we share it with</h2>
         <p>
           We use a small number of trusted service providers to run this website
-          and our business, including website hosting, a content and form
-          database, email delivery, and business email. They only process your
-          information to provide those services to us. We may also share
-          information if the law requires it.
+          and our business, including website hosting, spam protection, email
+          delivery, and business email. They only process your information to
+          provide those services to us. We may also share information if the law
+          requires it.
         </p>
 
         <h2>How long we keep it</h2>

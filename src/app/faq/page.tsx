@@ -69,7 +69,7 @@ export default function FaqPage() {
 
       <ClosingCta
         title="Still have a question?"
-        text="Book a free discovery call and ask it directly. No obligation, no sales pitch."
+        text="Request a free discovery call and ask it directly. No obligation, no sales pitch."
       />
     </main>
   );

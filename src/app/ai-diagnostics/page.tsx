@@ -70,10 +70,10 @@ export default function AiDiagnosticsPage() {
         intro="AI and workflow automation handle the repetitive parts of diagnostics. Engineering judgement decides what the results mean."
       >
         <Link
-          href="/book"
+          href="/contact#enquiry"
           className="inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
         >
-          Book a Free Discovery Call
+          Request a free discovery call
         </Link>
       </PageHeader>
 

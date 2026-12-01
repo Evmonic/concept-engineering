@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const steps = [
   {
-    title: "Book a call",
+    title: "Send an enquiry",
     detail: "Tell us about the equipment and the problem.",
   },
   {

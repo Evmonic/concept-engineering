@@ -49,10 +49,10 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3">
           <Link
-            href="/book"
+            href="/contact#enquiry"
             className="hidden rounded-lg bg-ink px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-brand-deeper sm:inline-flex"
           >
-            Book a Free Discovery Call
+            Request a free discovery call
           </Link>
 
           <button
@@ -103,11 +103,11 @@ export function SiteHeader() {
             ))}
             <li className="pt-3">
               <Link
-                href="/book"
+                href="/contact#enquiry"
                 onClick={close}
                 className="block rounded-lg bg-ink px-5 py-3 text-center font-semibold text-white"
               >
-                Book a Free Discovery Call
+                Request a free discovery call
               </Link>
             </li>
           </ul>

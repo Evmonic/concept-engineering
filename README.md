@@ -10,15 +10,15 @@ Designed and built by [Evmonic](https://github.com/Evmonic).
 
 ## Tech stack
 
-| Area                 | Tool                                                   |
-| -------------------- | ------------------------------------------------------ |
-| Framework            | [Next.js](https://nextjs.org) (App Router, TypeScript) |
-| Styling              | [Tailwind CSS](https://tailwindcss.com)                |
-| Icons                | [Lucide](https://lucide.dev)                           |
-| Content and bookings | [Sanity](https://www.sanity.io) (planned)              |
-| Email                | [Resend](https://resend.com) (planned)                 |
-| Hosting              | [Vercel](https://vercel.com)                           |
-| DNS and security     | [Cloudflare](https://www.cloudflare.com)               |
+| Area               | Tool                                                                   |
+| ------------------ | ---------------------------------------------------------------------- |
+| Framework          | [Next.js](https://nextjs.org) (App Router, TypeScript)                 |
+| Styling            | [Tailwind CSS](https://tailwindcss.com)                                |
+| Icons              | [Lucide](https://lucide.dev)                                           |
+| Contact form email | [Resend](https://resend.com)                                           |
+| Spam protection    | [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) |
+| Hosting            | [Vercel](https://vercel.com)                                           |
+| DNS and security   | [Cloudflare](https://www.cloudflare.com)                               |
 
 ## Getting started
 
@@ -32,6 +32,20 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+
+## Environment variables
+
+The contact form needs a few settings. Copy `.env.example` to `.env.local` and fill it in:
+
+| Variable                         | Purpose                                      |
+| -------------------------------- | -------------------------------------------- |
+| `RESEND_API_KEY`                 | Resend API key with sending access           |
+| `CONTACT_FROM_EMAIL`             | Sender address on the verified Resend domain |
+| `CONTACT_TO_EMAIL`               | Where enquiries are delivered                |
+| `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Cloudflare Turnstile site key                |
+| `TURNSTILE_SECRET_KEY`           | Cloudflare Turnstile secret key              |
+
+Without the Resend settings, local enquiries are printed to the terminal instead of emailed. Without the Turnstile keys, the spam check is skipped. Add the same variables in the hosting provider's settings for the live site.
 
 ## Scripts
 

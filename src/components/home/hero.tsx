@@ -39,10 +39,10 @@ export function Hero() {
 
           <div className="mt-2 flex flex-wrap gap-3">
             <Link
-              href="/book"
+              href="/contact#enquiry"
               className="rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
             >
-              Book a Free Discovery Call
+              Request a free discovery call
             </Link>
             <Link
               href="/services"
