@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const steps = [
   {
-    title: "Send an enquiry",
+    title: "Send an inquiry",
     detail: "Tell us about the equipment and the problem.",
   },
   {
@@ -32,7 +32,7 @@ export function AiAdvantage() {
         <p className="text-lg leading-relaxed text-body">
           AI and workflow automation take on the slow first stage of
           fault-finding: sorting symptoms, logs, and test data. That leaves
-          almost two decades of engineering judgement for the part that matters:
+          almost two decades of engineering judgment for the part that matters:
           deciding what gets repaired and how. Your equipment is back in service
           sooner.
         </p>

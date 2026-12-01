@@ -67,10 +67,10 @@ export default function AiDiagnosticsPage() {
       <PageHeader
         eyebrow="AI-powered diagnostics"
         title="Fault-finding that starts sooner and finishes faster"
-        intro="AI and workflow automation handle the repetitive parts of diagnostics. Engineering judgement decides what the results mean."
+        intro="AI and workflow automation handle the repetitive parts of diagnostics. Engineering judgment decides what the results mean."
       >
         <Link
-          href="/contact#enquiry"
+          href="/contact#inquiry"
           className="inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
         >
           Request a free discovery call

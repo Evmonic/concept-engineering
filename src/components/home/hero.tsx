@@ -39,7 +39,7 @@ export function Hero() {
 
           <div className="mt-2 flex flex-wrap gap-3">
             <Link
-              href="/contact#enquiry"
+              href="/contact#inquiry"
               className="rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
             >
               Request a free discovery call

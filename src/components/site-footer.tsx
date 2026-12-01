@@ -29,7 +29,7 @@ export function SiteFooter() {
             </Link>
           ))}
           <Link
-            href="/contact#enquiry"
+            href="/contact#inquiry"
             className="font-semibold text-brand-bright hover:text-white"
           >
             Request a free discovery call

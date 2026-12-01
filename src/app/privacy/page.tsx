@@ -47,10 +47,10 @@ export default function PrivacyPage() {
 
         <h2>How we use your information</h2>
         <ul>
-          <li>To respond to your enquiry and schedule discovery calls</li>
+          <li>To respond to your inquiry and schedule discovery calls</li>
           <li>To provide, quote for, and follow up on our services</li>
           <li>
-            To send you emails related to your enquiry or our work for you
+            To send you emails related to your inquiry or our work for you
           </li>
           <li>To meet our legal and accounting obligations</li>
         </ul>

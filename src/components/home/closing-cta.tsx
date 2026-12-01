@@ -19,7 +19,7 @@ export function ClosingCta({
           <p className="mt-3 text-lg leading-relaxed text-white/75">{text}</p>
         </div>
         <Link
-          href="/contact#enquiry"
+          href="/contact#inquiry"
           className="rounded-lg bg-brand-bright px-7 py-4 text-lg font-semibold text-ink transition-colors hover:bg-white"
         >
           Request a free discovery call

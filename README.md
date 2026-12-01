@@ -41,11 +41,11 @@ The contact form needs a few settings. Copy `.env.example` to `.env.local` and f
 | -------------------------------- | -------------------------------------------- |
 | `RESEND_API_KEY`                 | Resend API key with sending access           |
 | `CONTACT_FROM_EMAIL`             | Sender address on the verified Resend domain |
-| `CONTACT_TO_EMAIL`               | Where enquiries are delivered                |
+| `CONTACT_TO_EMAIL`               | Where inquiries are delivered                |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Cloudflare Turnstile site key                |
 | `TURNSTILE_SECRET_KEY`           | Cloudflare Turnstile secret key              |
 
-Without the Resend settings, local enquiries are printed to the terminal instead of emailed. Without the Turnstile keys, the spam check is skipped. Add the same variables in the hosting provider's settings for the live site.
+Without the Resend settings, local inquiries are printed to the terminal instead of emailed. Without the Turnstile keys, the spam check is skipped. Add the same variables in the hosting provider's settings for the live site.
 
 ## Scripts
 

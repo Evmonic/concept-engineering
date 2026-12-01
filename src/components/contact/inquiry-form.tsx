@@ -10,13 +10,13 @@ import {
   useRef,
 } from "react";
 import { CircleCheck } from "lucide-react";
-import { sendEnquiry, type EnquiryState } from "@/app/contact/actions";
+import { sendInquiry, type InquiryState } from "@/app/contact/actions";
 import {
   contactMethods,
   equipmentTypes,
   serviceOptions,
   urgencyLevels,
-} from "@/lib/enquiry-options";
+} from "@/lib/inquiry-options";
 
 type TurnstileApi = {
   render: (el: HTMLElement, options: { sitekey: string }) => string;
@@ -30,7 +30,7 @@ declare global {
   }
 }
 
-const initialState: EnquiryState = { status: "idle" };
+const initialState: InquiryState = { status: "idle" };
 const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 
 const inputClass =
@@ -47,9 +47,9 @@ function FieldError({ id, errors }: { id: string; errors?: string[] }) {
   );
 }
 
-export function EnquiryForm() {
+export function InquiryForm() {
   const [state, formAction, pending] = useActionState(
-    sendEnquiry,
+    sendInquiry,
     initialState,
   );
   const errors = state.fieldErrors ?? {};
@@ -95,11 +95,11 @@ export function EnquiryForm() {
       >
         <CircleCheck className="size-10 text-brand" aria-hidden="true" />
         <h3 className="mt-4 text-2xl font-bold">
-          Thanks, your enquiry has been sent.
+          Thanks, your inquiry has been sent.
         </h3>
         <p className="mt-3 text-lg leading-relaxed text-body">
           Edward will review it and get back to you to arrange a free discovery
-          call. A copy of your enquiry has been sent to your email.
+          call. A copy of your inquiry has been sent to your email.
         </p>
       </div>
     );
@@ -339,7 +339,7 @@ export function EnquiryForm() {
           disabled={pending}
           className="self-start rounded-lg bg-ink px-7 py-4 text-lg font-semibold text-white transition-colors hover:bg-brand-deeper disabled:opacity-60"
         >
-          {pending ? "Sending..." : "Send enquiry"}
+          {pending ? "Sending..." : "Send inquiry"}
         </button>
         <p className="text-sm text-body">
           By sending this form, you agree to our{" "}

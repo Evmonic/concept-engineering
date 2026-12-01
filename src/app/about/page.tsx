@@ -119,7 +119,7 @@ export default function AboutPage() {
             <p>
               Concept Engineering combines that experience with AI and workflow
               automation. The repetitive diagnostic work moves faster, while
-              every judgement call stays with an experienced engineer.
+              every judgment call stays with an experienced engineer.
             </p>
           </div>
         </div>
@@ -151,7 +151,7 @@ export default function AboutPage() {
             faster by combining engineering expertise with AI-powered tools.
           </blockquote>
           <Link
-            href="/contact#enquiry"
+            href="/contact#inquiry"
             className="mt-8 inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
           >
             Request a free discovery call

@@ -49,7 +49,7 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-3">
           <Link
-            href="/contact#enquiry"
+            href="/contact#inquiry"
             className="hidden rounded-lg bg-ink px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-brand-deeper sm:inline-flex"
           >
             Request a free discovery call
@@ -103,7 +103,7 @@ export function SiteHeader() {
             ))}
             <li className="pt-3">
               <Link
-                href="/contact#enquiry"
+                href="/contact#inquiry"
                 onClick={close}
                 className="block rounded-lg bg-ink px-5 py-3 text-center font-semibold text-white"
               >

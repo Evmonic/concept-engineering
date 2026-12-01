@@ -38,9 +38,9 @@ export default function TermsPage() {
         <h2>Discovery calls and services</h2>
         <p>
           Discovery calls are free, and there is no obligation to use our
-          services afterwards. Any work we carry out, including its scope,
-          price, and timeline, is agreed with you separately before it begins.
-          Those agreed terms apply to the work itself.
+          services afterward. Any work we carry out, including its scope, price,
+          and timeline, is agreed with you separately before it begins. Those
+          agreed terms apply to the work itself.
         </p>
 
         <h2>Accuracy of information</h2>

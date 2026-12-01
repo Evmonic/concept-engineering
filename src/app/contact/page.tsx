@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
-import { EnquiryForm } from "@/components/contact/enquiry-form";
+import { InquiryForm } from "@/components/contact/inquiry-form";
 import { PageHeader } from "@/components/page-header";
 import { site } from "@/lib/site";
 
@@ -9,7 +9,7 @@ const [emailUser, emailDomain] = site.email.split("@");
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Send Concept Engineering an enquiry about your medical devices, electronic boards, or general electronics, and request a free discovery call.",
+    "Send Concept Engineering an inquiry about your medical devices, electronic boards, or general electronics, and request a free discovery call.",
 };
 
 const methods = [
@@ -44,17 +44,17 @@ export default function ContactPage() {
       <PageHeader
         eyebrow="Contact"
         title="Get in touch"
-        intro="Tell us about your equipment and what you need. Edward will review your enquiry and get back to you to arrange a free discovery call."
+        intro="Tell us about your equipment and what you need. Edward will review your inquiry and get back to you to arrange a free discovery call."
       />
 
       <section className="mx-auto grid max-w-6xl gap-14 px-6 py-24 lg:grid-cols-[minmax(0,1fr)_360px]">
-        <div id="enquiry" className="min-w-0 scroll-mt-28">
-          <h2 className="text-3xl font-bold tracking-tight">Send an enquiry</h2>
+        <div id="inquiry" className="min-w-0 scroll-mt-28">
+          <h2 className="text-3xl font-bold tracking-tight">Send an inquiry</h2>
           <p className="mt-3 text-lg text-body">
             The more detail you share, the faster Edward can help.
           </p>
           <div className="mt-10">
-            <EnquiryForm />
+            <InquiryForm />
           </div>
         </div>
 

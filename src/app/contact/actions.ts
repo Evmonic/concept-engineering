@@ -8,10 +8,10 @@ import {
   equipmentTypes,
   serviceOptions,
   urgencyLevels,
-} from "@/lib/enquiry-options";
+} from "@/lib/inquiry-options";
 import { site } from "@/lib/site";
 
-export type EnquiryState = {
+export type InquiryState = {
   status: "idle" | "success" | "error";
   message?: string;
   fieldErrors?: Partial<Record<string, string[]>>;
@@ -19,7 +19,7 @@ export type EnquiryState = {
 
 const optionalText = (max: number) => z.string().trim().max(max).optional();
 
-const enquirySchema = z
+const inquirySchema = z
   .object({
     name: z.string().trim().min(1, "Please enter your name.").max(120),
     email: z
@@ -52,7 +52,7 @@ const enquirySchema = z
     message: "Please add a phone number so Edward can call you.",
   });
 
-type Enquiry = z.infer<typeof enquirySchema>;
+type Inquiry = z.infer<typeof inquirySchema>;
 
 const field = (formData: FormData, name: string) => {
   const value = formData.get(name);
@@ -84,7 +84,7 @@ async function verifyTurnstile(token: string | undefined) {
   }
 }
 
-function summarize(data: Enquiry) {
+function summarize(data: Inquiry) {
   return [
     `Name: ${data.name}`,
     `Email: ${data.email}`,
@@ -101,19 +101,19 @@ function summarize(data: Enquiry) {
   ].join("\n");
 }
 
-const sendError: EnquiryState = {
+const sendError: InquiryState = {
   status: "error",
-  message: `Sorry, your enquiry could not be sent. Please try again, or email ${site.email}.`,
+  message: `Sorry, your inquiry could not be sent. Please try again, or email ${site.email}.`,
 };
 
-export async function sendEnquiry(
-  _prev: EnquiryState,
+export async function sendInquiry(
+  _prev: InquiryState,
   formData: FormData,
-): Promise<EnquiryState> {
+): Promise<InquiryState> {
   // Honeypot: real visitors never see or fill this field.
   if (field(formData, "website")) return { status: "success" };
 
-  const parsed = enquirySchema.safeParse({
+  const parsed = inquirySchema.safeParse({
     name: field(formData, "name"),
     email: field(formData, "email"),
     phone: field(formData, "phone"),
@@ -150,10 +150,10 @@ export async function sendEnquiry(
 
   if (!apiKey || !from) {
     if (process.env.NODE_ENV !== "production") {
-      console.info(`[enquiry] Email is not configured. Enquiry:\n${summary}`);
+      console.info(`[inquiry] Email is not configured. Inquiry:\n${summary}`);
       return { status: "success" };
     }
-    console.error("[enquiry] RESEND_API_KEY or CONTACT_FROM_EMAIL is missing.");
+    console.error("[inquiry] RESEND_API_KEY or CONTACT_FROM_EMAIL is missing.");
     return sendError;
   }
 
@@ -163,25 +163,25 @@ export async function sendEnquiry(
     from,
     to,
     replyTo: data.email,
-    subject: `New enquiry: ${data.services.join(", ")} (${data.urgency})`,
-    text: `New enquiry from the website.\n\n${summary}\n\nReply to this email to respond to ${data.name}.`,
+    subject: `New inquiry: ${data.services.join(", ")} (${data.urgency})`,
+    text: `New inquiry from the website.\n\n${summary}\n\nReply to this email to respond to ${data.name}.`,
   });
 
   if (error) {
-    console.error("[enquiry] Failed to send notification:", error);
+    console.error("[inquiry] Failed to send notification:", error);
     return sendError;
   }
 
-  // Confirmation to the visitor. A failure here should not fail the enquiry.
+  // Confirmation to the visitor. A failure here should not fail the inquiry.
   const { error: confirmError } = await resend.emails.send({
     from,
     to: data.email,
     replyTo: to,
-    subject: "We've received your enquiry",
+    subject: "We've received your inquiry",
     text: [
       `Hi ${data.name},`,
       "",
-      `Thank you for contacting ${site.name}. We've received your enquiry, and Edward will review it and get back to you to arrange a free discovery call.`,
+      `Thank you for contacting ${site.name}. We've received your inquiry, and Edward will review it and get back to you to arrange a free discovery call.`,
       "",
       "Here is a copy of what you sent:",
       "",
@@ -193,7 +193,7 @@ export async function sendEnquiry(
   });
 
   if (confirmError) {
-    console.error("[enquiry] Failed to send confirmation:", confirmError);
+    console.error("[inquiry] Failed to send confirmation:", confirmError);
   }
 
   return { status: "success" };

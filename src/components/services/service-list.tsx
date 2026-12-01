@@ -81,7 +81,7 @@ export function ServiceList() {
                   ))}
                 </ul>
                 <Link
-                  href="/contact#enquiry"
+                  href="/contact#inquiry"
                   className="mt-6 inline-flex rounded-lg bg-ink px-5 py-3 font-semibold text-white transition-colors hover:bg-brand-deeper"
                 >
                   Request a free discovery call
