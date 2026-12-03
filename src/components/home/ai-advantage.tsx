@@ -37,9 +37,15 @@ export function AiAdvantage() {
         </p>
         <Link
           href="/ai-diagnostics"
-          className="font-semibold text-brand-deep hover:text-brand-deeper"
+          className="group/link font-semibold text-brand-deep hover:text-brand-deeper"
         >
-          How AI-powered diagnostics work <span aria-hidden="true">→</span>
+          How AI-powered diagnostics work{" "}
+          <span
+            aria-hidden="true"
+            className="inline-block transition-transform group-hover/link:translate-x-1"
+          >
+            →
+          </span>
         </Link>
       </div>
 
@@ -49,7 +55,7 @@ export function AiAdvantage() {
           return (
             <li
               key={step.title}
-              className="flex items-start gap-4.5 rounded-xl border border-line px-5.5 py-5"
+              className="reveal card-hover flex items-start gap-4.5 rounded-xl border border-line px-5.5 py-5"
             >
               <span
                 className={`flex size-9 shrink-0 items-center justify-center rounded-full font-bold ${

@@ -24,7 +24,7 @@ export function ServiceList() {
             key={slug}
             id={slug}
             aria-labelledby={`${slug}-heading`}
-            className="scroll-mt-28 rounded-2xl border border-line p-8 md:p-10"
+            className="reveal scroll-mt-28 rounded-2xl border border-line p-8 md:p-10"
           >
             <div className="flex flex-wrap gap-10">
               <div className="min-w-0 flex-[1_1_420px]">
@@ -82,7 +82,7 @@ export function ServiceList() {
                 </ul>
                 <Link
                   href="/contact#inquiry"
-                  className="mt-6 inline-flex rounded-lg bg-ink px-5 py-3 font-semibold text-white transition-colors hover:bg-brand-deeper"
+                  className="mt-6 inline-flex rounded-lg bg-ink px-5 py-3 font-semibold text-white button-lift hover:bg-brand-deeper"
                 >
                   Request a free discovery call
                 </Link>

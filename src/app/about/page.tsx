@@ -77,7 +77,7 @@ export default function AboutPage() {
           </div>
         </div>
 
-        <aside className="min-w-0 flex-[1_1_340px] rounded-2xl bg-ink p-8 text-white">
+        <aside className="reveal min-w-0 flex-[1_1_340px] rounded-2xl bg-ink p-8 text-white">
           <h3 className="text-lg font-semibold">Work with Edward directly</h3>
           <ul className="mt-5 flex flex-col gap-3">
             {focusAreas.map((area) => (
@@ -143,7 +143,10 @@ export default function AboutPage() {
         </h2>
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {advantages.map((a) => (
-            <div key={a.title} className="rounded-2xl border border-line p-7">
+            <div
+              key={a.title}
+              className="reveal card-hover rounded-2xl border border-line p-7"
+            >
               <h3 className="text-lg font-semibold">{a.title}</h3>
               <p className="mt-2 leading-relaxed text-body">{a.text}</p>
             </div>
@@ -153,7 +156,7 @@ export default function AboutPage() {
 
       {/* Mission */}
       <section className="mx-auto max-w-6xl px-6">
-        <figure className="rounded-3xl bg-ink px-8 py-14 text-white sm:px-14">
+        <figure className="reveal rounded-3xl bg-ink px-8 py-14 text-white sm:px-14">
           <figcaption className="text-sm font-semibold uppercase tracking-[0.08em] text-brand-bright">
             Mission
           </figcaption>
@@ -163,7 +166,7 @@ export default function AboutPage() {
           </blockquote>
           <Link
             href="/contact#inquiry"
-            className="mt-8 inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
+            className="mt-8 inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink button-lift hover:bg-white"
           >
             Request a free discovery call
           </Link>

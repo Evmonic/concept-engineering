@@ -36,7 +36,7 @@ export function WhyUs() {
           </h2>
           <div className="mt-8 grid gap-7 sm:grid-cols-2">
             {reasons.map((r) => (
-              <div key={r.title}>
+              <div key={r.title} className="reveal">
                 <h3 className="text-lg font-semibold">{r.title}</h3>
                 <p className="mt-2 leading-relaxed text-body">{r.detail}</p>
               </div>
@@ -44,7 +44,7 @@ export function WhyUs() {
           </div>
         </div>
 
-        <div className="min-w-0 flex-[1_1_380px] rounded-2xl bg-white p-8">
+        <div className="reveal min-w-0 flex-[1_1_380px] rounded-2xl bg-white p-8">
           <h2 className="text-2xl font-bold">Who we help</h2>
           <ul className="mt-5 flex flex-col gap-3.5">
             {audiences.map((a) => (

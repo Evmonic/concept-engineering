@@ -15,9 +15,9 @@ export function EquipmentSection() {
           {equipment.map(({ slug, title, summary, icon: Icon }) => (
             <div
               key={slug}
-              className="flex flex-col gap-3.5 rounded-2xl bg-white p-8"
+              className="reveal card-hover group flex flex-col gap-3.5 rounded-2xl border border-transparent bg-white p-8"
             >
-              <span className="flex size-12 items-center justify-center rounded-xl bg-mist">
+              <span className="flex size-12 items-center justify-center rounded-xl bg-mist transition-colors duration-300 group-hover:bg-brand/10">
                 <Icon
                   className="size-6 text-brand"
                   strokeWidth={1.8}

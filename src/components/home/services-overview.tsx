@@ -16,10 +16,10 @@ export function ServicesOverview() {
         {services.map(({ slug, title, summary, icon: Icon }) => (
           <article
             key={slug}
-            className="flex flex-col gap-3 rounded-2xl border border-line p-7 transition-colors hover:border-brand"
+            className="reveal card-hover group flex flex-col gap-3 rounded-2xl border border-line p-7"
           >
             <Icon
-              className="size-7 text-brand"
+              className="size-7 text-brand transition-transform duration-300 group-hover:scale-110"
               strokeWidth={1.8}
               aria-hidden="true"
             />
@@ -27,15 +27,21 @@ export function ServicesOverview() {
             <p className="leading-relaxed text-body">{summary}</p>
             <Link
               href={`/services#${slug}`}
-              className="mt-auto pt-2 font-semibold text-brand-deep hover:text-brand-deeper"
+              className="group/link mt-auto pt-2 font-semibold text-brand-deep hover:text-brand-deeper"
             >
-              Learn more <span aria-hidden="true">→</span>
+              Learn more{" "}
+              <span
+                aria-hidden="true"
+                className="inline-block transition-transform group-hover/link:translate-x-1"
+              >
+                →
+              </span>
               <span className="sr-only"> about {title}</span>
             </Link>
           </article>
         ))}
 
-        <article className="flex flex-col gap-3 rounded-2xl bg-ink p-7 text-white">
+        <article className="reveal card-hover flex flex-col gap-3 rounded-2xl border border-ink bg-ink p-7 text-white">
           <h3 className="text-xl font-semibold">
             Not sure which service you need?
           </h3>
@@ -45,9 +51,15 @@ export function ServicesOverview() {
           </p>
           <Link
             href="/contact#inquiry"
-            className="mt-auto pt-2 font-semibold text-brand-bright hover:text-white"
+            className="group/link mt-auto pt-2 font-semibold text-brand-bright hover:text-white"
           >
-            Request a free discovery call <span aria-hidden="true">→</span>
+            Request a free discovery call{" "}
+            <span
+              aria-hidden="true"
+              className="inline-block transition-transform group-hover/link:translate-x-1"
+            >
+              →
+            </span>
           </Link>
         </article>
       </div>

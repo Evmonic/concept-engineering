@@ -337,7 +337,7 @@ export function InquiryForm() {
         <button
           type="submit"
           disabled={pending}
-          className="self-start rounded-lg bg-ink px-7 py-4 text-lg font-semibold text-white transition-colors hover:bg-brand-deeper disabled:opacity-60"
+          className="self-start rounded-lg bg-ink px-7 py-4 text-lg font-semibold text-white button-lift hover:bg-brand-deeper disabled:opacity-60"
         >
           {pending ? "Sending..." : "Send inquiry"}
         </button>

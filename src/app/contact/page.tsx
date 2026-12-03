@@ -63,7 +63,7 @@ export default function ContactPage() {
           {methods.map(({ label, value, href, icon: Icon }) => (
             <div
               key={label}
-              className="flex min-w-0 items-start gap-4 rounded-2xl border border-line p-5"
+              className="card-hover flex min-w-0 items-start gap-4 rounded-2xl border border-line p-5"
             >
               <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-mist">
                 <Icon

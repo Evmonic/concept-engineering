@@ -71,7 +71,7 @@ export default function AiDiagnosticsPage() {
       >
         <Link
           href="/contact#inquiry"
-          className="inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink transition-colors hover:bg-white"
+          className="inline-flex rounded-lg bg-brand-bright px-6 py-4 font-semibold text-ink button-lift hover:bg-white"
         >
           Request a free discovery call
         </Link>
@@ -108,10 +108,10 @@ export default function AiDiagnosticsPage() {
           {benefits.map(({ title, text, icon: Icon }) => (
             <div
               key={title}
-              className="flex flex-col gap-3 rounded-2xl border border-line p-7"
+              className="reveal card-hover group flex flex-col gap-3 rounded-2xl border border-line p-7"
             >
               <Icon
-                className="size-7 text-brand"
+                className="size-7 text-brand transition-transform duration-300 group-hover:scale-110"
                 strokeWidth={1.8}
                 aria-hidden="true"
               />
@@ -135,7 +135,7 @@ export default function AiDiagnosticsPage() {
             {steps.map((step, i) => (
               <li
                 key={step.title}
-                className="flex flex-col gap-3 rounded-2xl bg-white p-7"
+                className="reveal card-hover flex flex-col gap-3 rounded-2xl border border-transparent bg-white p-7"
               >
                 <span className="flex size-10 items-center justify-center rounded-full bg-ink font-bold text-brand-bright">
                   {i + 1}
@@ -160,7 +160,7 @@ export default function AiDiagnosticsPage() {
             to return to service, and which repair is right.
           </p>
         </div>
-        <ul className="flex min-w-0 flex-[1_1_360px] flex-col gap-4 rounded-2xl bg-ink p-8 text-white">
+        <ul className="reveal flex min-w-0 flex-[1_1_360px] flex-col gap-4 rounded-2xl bg-ink p-8 text-white">
           {safeguards.map((item) => (
             <li key={item} className="flex gap-3">
               <Check

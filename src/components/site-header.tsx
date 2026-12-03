@@ -37,8 +37,10 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
-                className={`text-[15px] font-medium transition-colors hover:text-brand-deep ${
-                  active ? "text-brand-deep" : "text-ink/80"
+                className={`relative py-1 text-[15px] font-medium transition-colors after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:rounded-full after:bg-brand after:transition-transform after:duration-300 hover:text-brand-deep hover:after:scale-x-100 ${
+                  active
+                    ? "text-brand-deep after:scale-x-100"
+                    : "text-ink/80 after:scale-x-0"
                 }`}
               >
                 {item.label}
@@ -50,7 +52,7 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
           <Link
             href="/contact#inquiry"
-            className="hidden rounded-lg bg-ink px-5 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-brand-deeper sm:inline-flex"
+            className="hidden rounded-lg bg-ink px-5 py-3 text-[15px] font-semibold text-white button-lift hover:bg-brand-deeper sm:inline-flex"
           >
             Request a free discovery call
           </Link>
