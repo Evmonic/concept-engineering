@@ -8,7 +8,7 @@ import { ServiceList } from "@/components/services/service-list";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Diagnostics, repair, maintenance, consulting, training, and technical advisory for medical devices, electronic boards, and general electronics.",
+    "Diagnostics, repair, maintenance, consulting, training, technical advisory, and cybersecurity for medical devices, electronic boards, and general electronics.",
 };
 
 export default function ServicesPage() {

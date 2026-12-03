@@ -33,8 +33,8 @@ export function Hero() {
           <p className="max-w-xl text-lg leading-relaxed text-white/75">
             Expert diagnostics, repair, maintenance, and technical advisory for
             medical devices, electronic boards, and general electronics. All
-            backed by nearly two decades of experience across biomedical and
-            clinical engineering.
+            backed by over 15 years of experience across biomedical and clinical
+            engineering.
           </p>
 
           <div className="mt-2 flex flex-wrap gap-3">

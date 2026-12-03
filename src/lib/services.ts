@@ -5,6 +5,7 @@ import {
   Lightbulb,
   MessagesSquare,
   ScanSearch,
+  ShieldCheck,
   Wrench,
 } from "lucide-react";
 
@@ -126,5 +127,23 @@ export const services: Service[] = [
     audience: "Organizations that want a long-term engineering partner.",
     equipment: ["medical-devices", "electronic-boards", "general-electronics"],
     icon: Lightbulb,
+  },
+  {
+    slug: "cybersecurity",
+    title: "Cybersecurity",
+    summary:
+      "Security assessments and advice for connected medical devices and healthcare systems.",
+    description:
+      "Connected medical devices and healthcare information systems need protecting as well as maintaining. Edward assesses the risks and recommends practical steps to keep your equipment and data secure.",
+    included: [
+      "Security risk assessments for connected devices",
+      "Review of device and network configurations",
+      "Practical, prioritized recommendations",
+      "Advice on protecting healthcare information systems",
+    ],
+    audience:
+      "Hospitals, clinics, and device companies with networked equipment or patient data to protect.",
+    equipment: ["medical-devices"],
+    icon: ShieldCheck,
   },
 ];

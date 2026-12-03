@@ -8,14 +8,14 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Concept Engineering is led by Edward Kwaw Newton, a Biomedical & Clinical Engineer and Medical Device Consultant who works directly with every client.",
+    "Concept Engineering is led by Edward Kwaw Newton, a Biomedical and Clinical Engineer and cybersecurity specialist who works directly with every client.",
 };
 
 const focusAreas = [
   "Medical device diagnostics and repair",
   "Board-level and component-level electronics",
-  "Preventive and corrective maintenance",
-  "Training and technical advisory",
+  "Installation and maintenance",
+  "Connected medical device security",
 ];
 
 const advantages = [
@@ -56,13 +56,25 @@ export default function AboutPage() {
             Edward Kwaw Newton
           </h2>
           <p className="mt-2 font-medium text-brand-deep">
-            Biomedical &amp; Clinical Engineer · Medical Device Consultant
+            Biomedical &amp; Clinical Engineer · Cybersecurity Specialist
           </p>
-          {/* TODO: replace with Edward's short bio */}
-          <p className="mt-5 text-lg leading-relaxed text-body">
-            [Short bio: background, areas of focus, and how Edward likes to work
-            with clients.]
-          </p>
+          <div className="mt-5 flex flex-col gap-4 text-lg leading-relaxed text-body">
+            <p>
+              Edward is a Biomedical and Clinical Engineer with over 15 years of
+              hands-on experience in medical devices, electronics engineering,
+              and healthcare technology management. His expertise covers medical
+              equipment installation, maintenance, troubleshooting, and
+              technical solutions that improve equipment reliability,
+              operational efficiency, and patient safety.
+            </p>
+            <p>
+              He is also a cybersecurity specialist, with a particular focus on
+              securing connected medical devices and healthcare information
+              systems. By bringing biomedical engineering, electronics, and
+              cybersecurity together, he delivers technology solutions that are
+              safe, secure, reliable, and sustainable.
+            </p>
+          </div>
         </div>
 
         <aside className="min-w-0 flex-[1_1_340px] rounded-2xl bg-ink p-8 text-white">
@@ -105,10 +117,9 @@ export default function AboutPage() {
           </h2>
           <div className="mt-6 flex flex-col gap-5 text-lg leading-relaxed text-body">
             <p>
-              Edward is a Biomedical &amp; Clinical Engineer and Medical Device
-              Consultant with almost two decades of experience and a
-              Master&apos;s degree. He has spent his career diagnosing,
-              repairing, maintaining, and advising on critical equipment.
+              Edward holds a Master&apos;s degree and has spent over 15 years
+              installing, diagnosing, repairing, maintaining, and advising on
+              critical medical and electronic equipment.
             </p>
             <p>
               Over that time, one thing stood out: diagnosis is usually the

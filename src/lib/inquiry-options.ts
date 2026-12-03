@@ -5,6 +5,7 @@ export const serviceOptions = [
   "Consulting",
   "Training",
   "Technical advisory",
+  "Cybersecurity",
   "Not sure",
 ] as const;
 

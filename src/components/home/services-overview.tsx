@@ -8,11 +8,11 @@ export function ServicesOverview() {
         Services
       </p>
       <h2 className="mt-3 max-w-2xl text-3xl font-bold leading-tight tracking-tight sm:text-4xl">
-        Nearly two decades of experience applied to your diagnostics, repair,
-        and everything after
+        Over 15 years of experience applied to your diagnostics, repair, and
+        everything after
       </h2>
 
-      <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {services.map(({ slug, title, summary, icon: Icon }) => (
           <article
             key={slug}
@@ -34,6 +34,22 @@ export function ServicesOverview() {
             </Link>
           </article>
         ))}
+
+        <article className="flex flex-col gap-3 rounded-2xl bg-ink p-7 text-white">
+          <h3 className="text-xl font-semibold">
+            Not sure which service you need?
+          </h3>
+          <p className="leading-relaxed text-white/75">
+            Describe the problem, and Edward will point you in the right
+            direction.
+          </p>
+          <Link
+            href="/contact#inquiry"
+            className="mt-auto pt-2 font-semibold text-brand-bright hover:text-white"
+          >
+            Request a free discovery call <span aria-hidden="true">→</span>
+          </Link>
+        </article>
       </div>
     </section>
   );

@@ -155,9 +155,9 @@ export default function AiDiagnosticsPage() {
             AI supports the engineering. It does not replace it.
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-body">
-            Automation narrows the options. An engineer with almost two decades
-            of experience decides what the findings mean, whether equipment is
-            safe to return to service, and which repair is right.
+            Automation narrows the options. An engineer with over 15 years of
+            experience decides what the findings mean, whether equipment is safe
+            to return to service, and which repair is right.
           </p>
         </div>
         <ul className="flex min-w-0 flex-[1_1_360px] flex-col gap-4 rounded-2xl bg-ink p-8 text-white">

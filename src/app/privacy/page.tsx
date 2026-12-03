@@ -22,9 +22,9 @@ export default function PrivacyPage() {
         <h2>Who we are</h2>
         <p>
           Concept Engineering provides diagnostics, repair, maintenance,
-          consulting, training, and technical advisory services from{" "}
-          {site.location}. In this policy, &ldquo;we&rdquo; and &ldquo;us&rdquo;
-          mean Concept Engineering.
+          consulting, training, technical advisory, and cybersecurity services
+          from {site.location}. In this policy, &ldquo;we&rdquo; and
+          &ldquo;us&rdquo; mean Concept Engineering.
         </p>
 
         <h2>Information we collect</h2>
