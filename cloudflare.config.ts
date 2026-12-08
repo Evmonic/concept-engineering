@@ -6,6 +6,10 @@ export default defineConfig({
     name: "concept-engineering",
     entrypoint: "vinext/server/fetch-handler",
     compatibilityDate: "2026-12-08",
+    domains: [
+      "conceptengineeringsolutions.com",
+      "www.conceptengineeringsolutions.com",
+    ],
     assets: {
       htmlHandling: "none",
       notFoundHandling: "none",
